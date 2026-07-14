@@ -233,13 +233,9 @@ entry to `transport_kg_per_km` with your vehicle's real g CO2/km figure
 
 ---
 
-## 📄 License
-
-MIT License — see [LICENSE](LICENSE).
-
 ---
 
 ## 👤 Author
 
-**[Your Name]**
-GitHub: [@your-username](https://github.com/your-username)
+**SASWATA GHOSAL**
+GitHub: https://github.com/SaswataGA
