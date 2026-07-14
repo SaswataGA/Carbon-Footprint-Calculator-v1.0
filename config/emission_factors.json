@@ -1,0 +1,44 @@
+{
+    "_comment": "Emission factors sourced from EPA, UK DEFRA/DESNZ 2025, IEA, and Scarborough et al. 2014 (Climatic Change, EPIC-Oxford study). See README.md for full citations. All figures are kg CO2e unless noted otherwise.",
+
+    "transport_kg_per_km": {
+        "_comment": "Per-km factors. Car figures vary significantly by vehicle size/region - EPA-derived US average is ~0.249 kg/km, DEFRA UK average is ~0.17 kg/km. These three tiers interpolate between those anchors.",
+        "Small/Compact Car (Petrol)": 0.14,
+        "Medium Car (Petrol)": 0.19,
+        "Large Car/SUV (Petrol)": 0.25,
+        "Medium Car (Diesel)": 0.17,
+        "Motorcycle": 0.103,
+        "Bus": 0.089,
+        "Train": 0.035,
+        "Short-Haul Flight (under 3700km)": 0.126,
+        "Long-Haul Flight (3700km+)": 0.117
+    },
+
+    "electricity_grid_kg_per_kwh": {
+        "_comment": "Source: IEA Electricity 2025 report; GreenCalculus DEFRA/EPA/eGRID compilation. Pick the closest match to your actual grid, or use Custom.",
+        "Very Clean (Norway/France - hydro/nuclear)": 0.04,
+        "Clean (UK/Brazil)": 0.15,
+        "Global Average": 0.445,
+        "Moderate (US/Germany/Japan)": 0.4,
+        "Coal-Heavy (India/China/South Africa)": 0.65
+    },
+
+    "natural_gas_kg_per_kwh": 0.183,
+
+    "diet_kg_per_day": {
+        "_comment": "Source: Scarborough et al. 2014, 'Dietary greenhouse gas emissions of meat-eaters, fish-eaters, vegetarians and vegans in the UK', Climatic Change. Based on the EPIC-Oxford cohort study of 55,504 participants, age/sex-adjusted, standardized to a 2,000 kcal/day diet.",
+        "High Meat-Eater (100g+/day)": 7.19,
+        "Medium Meat-Eater (50-99g/day)": 5.63,
+        "Low Meat-Eater (under 50g/day)": 4.67,
+        "Fish-Eater": 3.91,
+        "Vegetarian": 3.81,
+        "Vegan": 2.89
+    },
+
+    "benchmarks_tonnes_per_year": {
+        "_comment": "Source: Global Carbon Project 2025 / Our World in Data; University of Michigan Center for Sustainable Systems; IPCC AR6.",
+        "Global Average": 4.7,
+        "US Average": 16.0,
+        "IPCC 1.5C Target (2030)": 2.3
+    }
+}
